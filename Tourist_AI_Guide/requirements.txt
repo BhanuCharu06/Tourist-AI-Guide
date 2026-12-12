@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+joblib
+requests
+gTTS
+Pillow
+google-generativeai
+python-dotenv
+IPython
+spacy
+folium
+geocoder

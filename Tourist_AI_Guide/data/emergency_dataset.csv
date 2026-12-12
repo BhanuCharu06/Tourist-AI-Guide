@@ -1,0 +1,299 @@
+text,intent
+Help! My friend fainted near India Gate in Delhi!,medical_emergency
+"Need ambulance quickly, man injured in Mumbai Central",medical_emergency
+"Fell off bike near MG Road Bangalore, bleeding badly",medical_emergency
+"Someone collapsed at Chennai airport, please send help",medical_emergency
+"Having chest pain near Kochi marine drive, urgent help",medical_emergency
+"I can’t breathe properly, in a hotel in Goa",medical_emergency
+"Accident on highway near Jaipur, people hurt",medical_emergency
+"My head is bleeding, need hospital fast",medical_emergency
+"Mera friend faint ho gaya near Connaught Place Delhi, pls help",medical_emergency
+"Bhaiya, ambulance bhejo, friend ko chot lag gayi Mumbai me",medical_emergency
+"Fell from scooter near Bangalore MG Road, bleeding",medical_emergency
+"I feel dizzy, urgently need doctor in Chennai",medical_emergency
+Help! Chest pain near Kochi backwater,medical_emergency
+"Friend injured in Goa beach accident, need ambulance",medical_emergency
+"My leg broken near Jaipur Fort, urgent help needed",medical_emergency
+"Bhai, mera friend unconscious in Delhi metro",medical_emergency
+"Friend ko bleeding ho gayi, please ambulance Chennai",medical_emergency
+"Head injury near Bangalore park, emergency",medical_emergency
+"I am feeling unwell near Mumbai CST, pls help",medical_emergency
+"Accident near Goa airport, people hurt badly",medical_emergency
+"Friend fainted at Delhi railway station, need help",medical_emergency
+Mujhe doctor chahiye urgently near Pune,medical_emergency
+Bleeding from leg after fall in Jaipur market,medical_emergency
+Friend collapsed in Chennai hotel lobby,medical_emergency
+"Chest pain suddenly in Goa resort, pls send ambulance",medical_emergency
+My friend injured in accident near Mumbai mall,medical_emergency
+Emergency! Head injury at Bangalore metro,medical_emergency
+"Mera dost faint ho gaya, help in Delhi",medical_emergency
+Need immediate hospital support near Jaipur Fort,medical_emergency
+Friend fell from stairs in Kochi hotel,medical_emergency
+"Ambulance required, accident near Chennai Marina",medical_emergency
+Friend having seizure in Goa beach,medical_emergency
+My friend fell from bike in Pune,medical_emergency
+"Bleeding hand, urgent hospital near Bangalore",medical_emergency
+Friend collapsed while trekking in Manali,medical_emergency
+Mera dost hurt hua near Jaipur palace,medical_emergency
+Friend fainted in Delhi metro train,medical_emergency
+"Bhaiya, urgent ambulance needed in Chennai market",medical_emergency
+Friend injured in accident near Mumbai airport,medical_emergency
+"Leg broken, emergency help needed near Kochi",medical_emergency
+"Chest pain near Delhi mall, pls help",medical_emergency
+Friend collapsed near Bangalore temple,medical_emergency
+Friend bleeding in Goa hotel room,medical_emergency
+"Unconscious friend near Pune station, pls help",medical_emergency
+Need urgent doctor for friend in Jaipur street,medical_emergency
+"Friend fainted, ambulance required near Delhi beach",medical_emergency
+My wallet got stolen at Delhi metro,police_report
+Somebody took my bag near Mumbai CST station,police_report
+"Taxi driver misbehaved, I feel unsafe in Kolkata",police_report
+Someone is following me near Connaught Place,police_report
+Got robbed near Charminar Hyderabad,police_report
+My phone was snatched in Pune,police_report
+"I saw a fight near Jaipur market, need police",police_report
+Mera bag kho gaya near Delhi Railway Station,police_report
+"Bhaiya, someone snatched my wallet Mumbai",police_report
+"Feeling unsafe, taxi driver rude near Kolkata",police_report
+"Need police urgently, fight started in Jaipur",police_report
+"Phone theft near Hyderabad Charminar, help",police_report
+My belongings taken near Pune station,police_report
+Suspicious person following me in Delhi,police_report
+"Robbery happened near Mumbai CST, pls contact police",police_report
+"Bag missing in Jaipur market, I need help",police_report
+"Mujhe police chahiye, my phone stolen near Chennai",police_report
+Someone harassing tourists near Delhi airport,police_report
+"Wallet theft at Bangalore MG Road, pls help",police_report
+"Taxi driver overcharging in Goa, need police",police_report
+"Mujhe police chahiye, fight near Jaipur",police_report
+"Phone snatched near Delhi metro, pls help",police_report
+Bag taken by stranger near Pune station,police_report
+Suspicious activity near Mumbai CST,police_report
+"Mujhe help chahiye, taxi driver ne paise zyada liye",police_report
+"Someone stealing wallet in Chennai, urgent",police_report
+"Robbery attempt in Bangalore, need police",police_report
+"Feeling unsafe near Goa market, pls call police",police_report
+Taxi driver behaving rude near Delhi,police_report
+Mera phone snatched near Jaipur,police_report
+"Bag missing in Kochi, need police help",police_report
+Fight happened near Delhi mall,police_report
+Suspicious person following near Mumbai airport,police_report
+"Wallet stolen at Bangalore temple, pls help",police_report
+Taxi driver ne cheat kiya near Chennai,police_report
+"Robbery near Pune market, emergency",police_report
+Bag taken from hotel room in Delhi,police_report
+Suspicious vehicle near Jaipur palace,police_report
+Phone stolen near Kochi railway station,police_report
+Someone is threatening me near Delhi metro,police_report
+Taxi driver harassing tourists in Mumbai,police_report
+"Bag missing near Hyderabad station, urgent",police_report
+"Robbery incident near Chennai beach, pls help",police_report
+"Mujhe help chahiye, wallet stolen near Goa",police_report
+"Fight near Bangalore MG Road, police needed",police_report
+I lost my passport near Red Fort Delhi,lost_item
+Misplaced my bag at Mumbai airport,lost_item
+Can't find my phone in the taxi to Goa,lost_item
+My wallet missing from hotel room in Chennai,lost_item
+Dropped my passport somewhere in Kochi,lost_item
+Lost my camera at Taj Mahal,lost_item
+Forgot my purse in restaurant near Jaipur,lost_item
+Mera phone kho gaya near Delhi metro,lost_item
+"Wallet missing in Mumbai CST, pls help",lost_item
+My passport left somewhere in Chennai hotel,lost_item
+Bag disappeared near Bangalore MG Road,lost_item
+Camera chori ho gayi in Goa beach,lost_item
+Lost keys somewhere near Jaipur Fort,lost_item
+"Mera passport gum gaya, embassy contact chahiye",lost_item
+"Phone lost near Delhi Airport, urgent pls",lost_item
+Forgot wallet in taxi near Pune station,lost_item
+Bag missing in Hyderabad Charminar area,lost_item
+Camera missing in Kochi backwater hotel,lost_item
+My luggage lost at Mumbai airport,lost_item
+Mera phone kahin kho gaya Goa,lost_item
+"Lost my wallet in Jaipur market, pls help",lost_item
+Passport lost near Delhi railway station,lost_item
+Bag misplaced near Chennai Marina,lost_item
+Phone missing near Bangalore temple,lost_item
+"Wallet chori ho gaya Mumbai, pls assist",lost_item
+"Camera lost near Jaipur palace, help pls",lost_item
+Keys misplaced at Pune station,lost_item
+Passport left in hotel room near Goa,lost_item
+"Phone missing in Delhi metro, urgent",lost_item
+"Bag lost near Bangalore MG Road, pls help",lost_item
+"Camera left somewhere in Chennai, pls help",lost_item
+Wallet lost near Kochi resort,lost_item
+Keys missing near Jaipur market,lost_item
+Passport misplaced in Mumbai CST,lost_item
+Bag lost in Hyderabad Charminar area,lost_item
+Phone chori ho gaya near Goa beach,lost_item
+"Wallet misplaced in Delhi, pls assist",lost_item
+"Passport gone near Bangalore temple, urgent",lost_item
+Camera missing in Pune station,lost_item
+Bag left in Chennai hotel room,lost_item
+Phone misplaced near Jaipur Fort,lost_item
+Wallet missing in Kochi backwater,lost_item
+Keys lost near Mumbai airport,lost_item
+Passport misplaced near Delhi mall,lost_item
+There’s smoke in the hotel kitchen,fire
+Building caught fire near Delhi station,fire
+Fire in my room at Goa resort,fire
+Explosion sound at Pune market area,fire
+Restaurant burning near Chennai beach,fire
+Short circuit and fire near Mumbai mall,fire
+Fire lag gayi hotel kitchen me Goa me,fire
+"Heavy smoke near Delhi metro, pls send help",fire
+"Bhaiya, fire brigade bhejo, building me aag lagi",fire
+"Smoke visible near Bangalore park, urgent",fire
+Flames seen in restaurant at Jaipur market,fire
+Fire alarm ringing in Chennai hotel,fire
+Kitchen fire near Kochi backwater resort,fire
+Hotel room catching fire in Mumbai,fire
+Short circuit and fire in Delhi mall,fire
+Restaurant caught fire near Hyderabad Charminar,fire
+Building burning near Pune railway station,fire
+Smoke and flames at Goa beach resort,fire
+Urgent! Fire in hotel room Delhi,fire
+"Pls send fire brigade, smoke at Jaipur market",fire
+"Fire in Delhi metro station, urgent!",fire
+Smoke in Bangalore MG Road building,fire
+Restaurant fire near Chennai Marina,fire
+"Fire alarm in Mumbai mall, pls help",fire
+Short circuit fire in Jaipur hotel,fire
+Smoke seen near Kochi resort,fire
+Flames at Hyderabad Charminar area,fire
+"Fire in Goa hotel kitchen, urgent",fire
+Smoke in Delhi hotel lobby,fire
+"Fire in Bangalore park, send brigade",fire
+Restaurant kitchen fire near Chennai market,fire
+"Smoke near Mumbai airport, emergency",fire
+"Fire in hotel room Jaipur, pls help",fire
+Building on fire near Pune city,fire
+Short circuit flames in Delhi apartment,fire
+Fire brigade required near Kochi backwater,fire
+"Smoke in Hyderabad market, urgent",fire
+Fire in Goa resort room,fire
+Restaurant burning near Delhi mall,fire
+Fire in Bangalore metro station,fire
+Smoke and flames at Chennai beach hotel,fire
+Kitchen fire in Mumbai mall,fire
+"Fire in Jaipur hotel, urgent assistance",fire
+"Smoke near Kochi station, pls help",fire
+Flames at Delhi airport building,fire
+"I lost my visa, need embassy contact",embassy_help
+"Passport stolen in India, need US embassy info",embassy_help
+How to reach Indian embassy in Thailand?,embassy_help
+Need to report lost documents to embassy,embassy_help
+"Stuck in visa issue, need embassy support",embassy_help
+"Mera passport gum gaya, embassy contact chahiye",embassy_help
+"Lost visa papers, urgent embassy help",embassy_help
+"Embassy number pls, lost passport in India",embassy_help
+Need consular assistance for lost visa in Delhi,embassy_help
+"Stuck with immigration problem near Mumbai, pls advise",embassy_help
+"Visa expired, embassy support needed urgently",embassy_help
+"Mujhe embassy jana hai, passport missing",embassy_help
+"Lost documents, need embassy ASAP in Chennai",embassy_help
+How to contact Indian embassy near Jaipur?,embassy_help
+Embassy help needed for lost papers in Bangalore,embassy_help
+"Need US consulate info, passport missing",embassy_help
+"Visa lost, please tell nearest embassy Delhi",embassy_help
+"Passport gone, embassy help in Goa",embassy_help
+"Lost documents, pls assist embassy Mumbai",embassy_help
+Need consular support for lost passport Hyderabad,embassy_help
+"Mera visa chori ho gaya, embassy help pls",embassy_help
+"Passport missing in Delhi, need embassy contact",embassy_help
+"Lost papers in Mumbai, pls guide embassy",embassy_help
+Embassy urgent help needed for visa problem,embassy_help
+"Stuck with documents near Bangalore, embassy pls",embassy_help
+"Visa issue in Goa, pls contact embassy",embassy_help
+"Lost passport near Chennai, consular support pls",embassy_help
+Need embassy contact near Jaipur for lost visa,embassy_help
+"Urgent! Lost documents, embassy in Delhi pls",embassy_help
+"Mujhe consulate contact chahiye, passport lost",embassy_help
+"Lost papers near Hyderabad, need embassy",embassy_help
+"Visa lost in Mumbai, pls contact consulate",embassy_help
+"Lost passport in Kochi, embassy help needed",embassy_help
+Embassy support needed for lost visa in Bangalore,embassy_help
+"Lost documents near Delhi metro, embassy pls",embassy_help
+"Passport missing in Goa, need embassy help",embassy_help
+"Visa papers lost near Chennai, urgent embassy help",embassy_help
+"Mera passport chori ho gaya, embassy urgent",embassy_help
+"Lost visa near Mumbai, pls contact embassy",embassy_help
+Embassy support for lost passport Hyderabad pls,embassy_help
+"Lost documents in Bangalore, embassy contact needed",embassy_help
+Need embassy guidance for visa issue in Delhi,embassy_help
+"Lost passport near Jaipur, consular help pls",embassy_help
+"Visa missing in Goa, embassy help needed",embassy_help
+"Mera visa gum ho gaya, embassy contact pls",embassy_help
+Missed my flight from Delhi airport,transport_issue
+"Train got cancelled in Mumbai, please suggest",transport_issue
+"Taxi driver not letting me go, overcharging",transport_issue
+My bus broke down near Jaipur,transport_issue
+Need help booking cab from Kochi,transport_issue
+Train cancel ho gayi Mumbai se Pune,transport_issue
+Auto driver rude near Delhi metro,transport_issue
+Flight delayed badly from Chennai,transport_issue
+Bus stuck near Bangalore MG Road,transport_issue
+Lost ticket in Pune station,transport_issue
+Need cab urgently from Hyderabad,transport_issue
+Taxi driver ne paise zyada liye near Goa,transport_issue
+"Train problem at Jaipur, pls advise",transport_issue
+"Flight missed in Delhi airport, pls help",transport_issue
+Bus not available near Kochi,transport_issue
+Train rescheduled suddenly near Mumbai,transport_issue
+Taxi not coming in Bangalore,transport_issue
+Auto driver ne dhoka diya near Chennai,transport_issue
+Flight rescheduled last minute Delhi,transport_issue
+Missed train from Jaipur station,transport_issue
+"Flight delay in Mumbai airport, urgent pls",transport_issue
+Bus broke down near Delhi metro,transport_issue
+Train cancelled in Bangalore station,transport_issue
+Auto driver rude near Kochi beach,transport_issue
+"Flight missed in Jaipur airport, pls help",transport_issue
+Taxi driver scam near Chennai Marina,transport_issue
+Bus not running near Pune,transport_issue
+"Train delayed in Delhi, pls guide",transport_issue
+Taxi driver overcharged near Goa airport,transport_issue
+Flight missed near Hyderabad station,transport_issue
+"Bus stuck in Bangalore, urgent help",transport_issue
+Train rescheduled near Mumbai CST,transport_issue
+Taxi driver ne paise zyada liye near Jaipur,transport_issue
+"Flight rescheduled in Delhi airport, pls help",transport_issue
+Bus breakdown near Kochi Marina,transport_issue
+Train cancelled near Pune station,transport_issue
+"Taxi driver not coming Mumbai, urgent",transport_issue
+"Flight delayed Chennai airport, pls assist",transport_issue
+Bus not available near Bangalore MG Road,transport_issue
+"I am lost near Gateway of India, can’t find my hotel",general_help
+"Don’t know local language, need help in Chennai",general_help
+I’m confused which train to take to Agra,general_help
+Looking for tourist help desk near Delhi,general_help
+Need directions to Jaipur Fort,general_help
+Where can I find a pharmacy near me?,general_help
+"Bhaiya, I am lost in Goa, pls guide me",general_help
+"Can’t find my hotel in Mumbai, pls help",general_help
+Need tourist info desk near Bangalore,general_help
+"I don’t know local language in Hyderabad, help!",general_help
+Confused about train timings near Pune,general_help
+Where can I eat near Delhi airport?,general_help
+Need directions to Kochi backwaters,general_help
+"I am lost in Jaipur market, pls assist",general_help
+Tourist help needed near Chennai Marina,general_help
+Where is nearest pharmacy in Bangalore?,general_help
+I don’t know which bus to take near Goa,general_help
+"Lost in Delhi metro, need guidance pls",general_help
+Need help navigating Mumbai CST station,general_help
+Confused about sightseeing near Jaipur Fort,general_help
+Tourist info needed near Delhi railway station,general_help
+Can’t find hotel in Kochi backwaters,general_help
+Need guidance near Bangalore temple,general_help
+"Lost near Goa beach, pls help",general_help
+Where to eat near Jaipur market?,general_help
+Need tourist guidance in Chennai Marina,general_help
+"Lost in Hyderabad Charminar area, pls help",general_help
+Confused about local bus timings in Delhi,general_help
+Looking for police station near Mumbai CST,general_help
+Tourist help desk near Bangalore MG Road,general_help
+Need directions near Pune city,general_help
+"Lost near Jaipur Fort temple, pls assist",general_help
+Need guidance near Kochi resort,general_help
+Tourist assistance needed in Goa beach area,general_help
